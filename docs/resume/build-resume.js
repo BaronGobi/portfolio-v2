@@ -34,24 +34,28 @@ const link = (text, href, o = {}) =>
 
 const heading = (text) =>
   new Paragraph({
-    spacing: { before: 120, after: 40 },
+    spacing: { before: 100, after: 40 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: "000000", space: 1 } },
     keepNext: true,
     children: [t(text, { bold: true, size: 22 })],
   });
 
-const entry = (org, place, role, dates, first = false) => [
+// `roles` is a list of [title, dates], newest first: one line each.
+const entry = (org, place, roles, first = false) => [
   new Paragraph({
     tabStops: right,
     spacing: { before: first ? 20 : 80 },
     keepNext: true,
     children: [t(org, { bold: true }), t(`\t${place}`, { bold: true })],
   }),
-  new Paragraph({
-    tabStops: right,
-    keepNext: true,
-    children: [t(role, { italics: true }), t(`\t${dates}`, { italics: true })],
-  }),
+  ...roles.map(
+    ([role, dates]) =>
+      new Paragraph({
+        tabStops: right,
+        keepNext: true,
+        children: [t(role, { italics: true }), t(`\t${dates}`, { italics: true })],
+      }),
+  ),
 ];
 
 const bullet = (...runs) =>
@@ -98,7 +102,7 @@ const children = [
     alignment: AlignmentType.CENTER,
     spacing: { after: 60 },
     children: [
-      t("Tokyo, Japan"),
+      t("Jakarta, Indonesia"),
       sep(),
       link("Portfolio", "https://baron-gobi.vercel.app/"),
       sep(),
@@ -106,7 +110,7 @@ const children = [
       sep(),
       link("GitHub", "https://github.com/Barongobber"),
       sep(),
-      t("+81 70-9046-2369"),
+      t("+62 818-0392-6756"),
       sep(),
       link("barongobirn@gmail.com", "mailto:barongobirn@gmail.com"),
     ],
@@ -116,24 +120,38 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
+        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces, now also leading CI/CD migration and application security remediation at enterprise scale. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
       ),
     ],
   }),
 
   heading("WORK EXPERIENCE"),
   ...entry(
-    "Tomato Co., Ltd.",
-    "Tokyo, Japan",
-    "Website Developer",
-    "April 2024 – Present",
+    "PT Freeport Indonesia",
+    "Jakarta, Indonesia",
+    [["Application Infrastructure Engineer", "June 2025 – Present"]],
     true,
   ),
   bullet(
-    "Completing hands-on Angular training to strengthen front-end development skills.",
+    "Led the Azure DevOps-to-GitHub migration team: planned the move of 500+ repositories, reported progress, kept deliverables on schedule and established a new CI/CD standard.",
+  ),
+  bullet(
+    "Migrated 500+ code repositories with their CI/CD pipelines, using automation scripts to install CI/CD for 300+ applications across IaaS, PaaS and on-premises environments.",
+  ),
+  bullet(
+    "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
+  ),
+  bullet(
+    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
   ),
 
-  ...entry("Scandiweb", "Riga, Latvia", "Web Developer", "March 2022 – February 2024"),
+  ...entry("Scandiweb", "Remote · Riga, Latvia", [
+    ["Senior Web Developer", "July 2024 – Present"],
+    ["Web Developer", "March 2022 – February 2024"],
+  ]),
+  bullet(
+    "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
+  ),
   bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
@@ -149,14 +167,20 @@ const children = [
     ".",
   ),
   bullet(
-    "Leveraged Fastly CDN image optimization to serve images sized for each user’s device, improving load time and data efficiency by 5–10%.",
+    "Leveraged Fastly CDN image optimization to serve device-sized images, improving load time and data efficiency by 5–10%.",
+  ),
+
+  ...entry("Tomato Co., Ltd.", "Tokyo, Japan", [
+    ["Website Developer", "April 2024 – June 2024"],
+  ]),
+  bullet(
+    "Completed hands-on Angular training to strengthen front-end development skills.",
   ),
 
   ...entry(
     "Overseas Indonesian Students’ Association Alliance – Edufest",
     "Jakarta, Indonesia",
-    "Full-Stack Developer & Head of IT Division",
-    "December 2020 – June 2022",
+    [["Full-Stack Developer & Head of IT Division", "December 2020 – June 2022"]],
   ),
   bullet(
     "Initiated the procurement of the Education Festival registration website and integrated it with Google Forms and Google Drive, making the event visible and accessible to people in every region of Indonesia.",
@@ -174,60 +198,50 @@ const children = [
     "Supervised a 4-person development team and prepared the project budget, achieving 90% on-time delivery with Jira Kanban boards and 80% cost savings through GitHub Student Developer Pack benefits.",
   ),
 
-  heading("LEADERSHIP EXPERIENCE"),
-  ...entry(
-    "Test Preparation Indonesian Student Society",
-    "Johor Bahru, Malaysia",
-    "Event Director",
-    "October 2019 – February 2020",
-    true,
-  ),
-  bullet(
-    "Led the event committee and partnered with final-year students to deliver mentoring sessions, with 90% of attendees passing the subject taught.",
-  ),
-  bullet(
-    "Spearheaded event promotion to Indonesian students on campus through Instagram and the campus wall magazine, attracting 100+ registrants and 60+ attendees from the Indonesian student community.",
-  ),
-  bullet(
-    "Mentored first- and second-year students in Digital Logic and Programming Technique, reducing the number of Indonesian students repeating these courses by 80%.",
-  ),
-
   heading("EDUCATION"),
   ...entry(
     "University Technology of Malaysia",
     "Johor Bahru, Malaysia",
-    "Bachelor of Computer Science (Software Engineering), CGPA 3.88/4.00",
-    "February 2019 – February 2023",
+    [
+      [
+        "Bachelor of Computer Science (Software Engineering), CGPA 3.88/4.00",
+        "February 2019 – February 2023",
+      ],
+    ],
     true,
   ),
   bullet(
     t("Awards: ", { bold: true }),
     "International Scholar Award, Faculty of Computing (2022); Dean’s List Awardee; Highest Distinction Student, Perhimpunan Pelajar Indonesia UTM (2021 & 2022); Karawang Scholarship Awardee.",
   ),
-  bullet(
-    "Authored the Software Design Document (package, component and sequence diagrams), Software Requirements Document (requirements elicitation) and Software Testing Document (black-box testing) for the PPI Edufest website procurement.",
-  ),
 
   heading("CERTIFICATIONS"),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Front-End Developer (July 2023) – ",
+    "Adobe Certified Expert – Adobe Commerce Developer (September 2024 – September 2028) – ",
     link(
       "View credential",
-      "https://www.credly.com/badges/5a242698-e37b-4e29-b1ab-9e496b6ff166/public_url",
+      "https://certification.adobe.com/credential/verify/125b4f29-7eda-4490-a66b-32d5c9c9e647/linkedin",
     ),
   ),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Developer (August 2023) – ",
+    "Adobe Certified Expert – Adobe Commerce Front-End Developer (April 2025 – September 2028) – ",
     link(
       "View credential",
-      "https://www.credly.com/badges/437401c2-d4fb-4a80-8e99-1c897d59159d/public_url",
+      "https://certification.adobe.com/credential/verify/68d9eb90-2463-11f0-9883-42010a40002a/linkedin",
+    ),
+  ),
+  bullet(
+    "Hyvä Certified Associate Developer (September 2026) – ",
+    link(
+      "View credential",
+      "https://www.credly.com/badges/217c5a7d-92ee-4515-9b36-2d562bc155c6/public_url",
     ),
   ),
 
-  heading("SKILLS, LANGUAGES & INTERESTS"),
+  heading("SKILLS & LANGUAGES"),
   line(
     "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | Linux | Nginx | Jira | Java | C++",
+    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Azure DevOps | Linux | Nginx | Jira | Java | C++",
   ),
   line(
     "Soft Skills",
@@ -235,11 +249,7 @@ const children = [
   ),
   line(
     "Languages",
-    "English (business level; 2 years of work experience in the EU), Indonesian (native), Japanese (basic)",
-  ),
-  line(
-    "Interests",
-    "Mobile and Web Development, Mentoring, Traveling, Gaming, Learning New Things",
+    "English (business level; 4+ years with an EU-based company), Indonesian (native), Japanese (basic)",
   ),
 ];
 
@@ -275,7 +285,7 @@ const doc = new Document({
       properties: {
         page: {
           size: { width: 12240, height: 15840 },
-          margin: { top: 576, bottom: 460, left: 864, right: 864 },
+          margin: { top: 432, bottom: 400, left: 864, right: 864 },
         },
       },
       children,

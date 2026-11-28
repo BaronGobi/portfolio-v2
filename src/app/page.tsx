@@ -23,8 +23,8 @@ const personSchema = {
   email: `mailto:${profile.email}`,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Tokyo",
-    addressCountry: "JP",
+    addressLocality: "Jakarta",
+    addressCountry: "ID",
   },
   sameAs: socials
     .filter((social) => social.href.startsWith("http"))

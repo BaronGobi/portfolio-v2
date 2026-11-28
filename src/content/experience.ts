@@ -3,23 +3,40 @@ import type { Education, Experience } from "./types";
 /** Professional experience, newest first. */
 export const workExperience: Experience[] = [
   {
-    company: "Tomato Co., Ltd.",
-    location: "Tokyo, Japan",
-    positions: [{ title: "Website Developer", start: "2024-04", end: null }],
+    company: "PT Freeport Indonesia",
+    location: "Jakarta, Indonesia",
+    positions: [
+      { title: "Application Infrastructure Engineer", start: "2025-06", end: null },
+    ],
     tasks: [
-      "Completing hands-on Angular training to strengthen front-end development skills.",
+      "Led the Azure DevOps-to-GitHub migration team: planned the move of 500+ repositories, reported progress, kept deliverables on schedule and established a new CI/CD standard.",
+      "Migrated 500+ code repositories with their CI/CD pipelines, using automation scripts to install CI/CD for 300+ applications across IaaS, PaaS and on-premises environments.",
+      "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
+      "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
     ],
   },
   {
     company: "Scandiweb",
     location: "Remote · Riga, Latvia",
-    positions: [{ title: "Web Developer", start: "2022-03", end: "2024-02" }],
+    positions: [
+      { title: "Senior Web Developer", start: "2024-07", end: null },
+      { title: "Web Developer", start: "2022-03", end: "2024-02" },
+    ],
     tasks: [
+      "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
       "Optimized the progressive web app (PWA) storefront of a Magento 2 (PHP) application built on ScandiPWA (React), raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
       "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store's customer service team, enabling them to resolve stuck production orders manually.",
       "Leveraged CMA (Create Magento App) to run every Magento 2 dependency, including Redis, Elasticsearch, Nginx and MariaDB, in Docker containers.",
       "Developed front-end PWA compatibility for third-party Magento extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the marketplace.",
       "Leveraged Fastly CDN image optimization to serve images sized for each user's device, improving load time and data efficiency by 5–10%.",
+    ],
+  },
+  {
+    company: "Tomato Co., Ltd.",
+    location: "Tokyo, Japan",
+    positions: [{ title: "Website Developer", start: "2024-04", end: "2024-06" }],
+    tasks: [
+      "Completed hands-on Angular training to strengthen front-end development skills.",
     ],
   },
   {
