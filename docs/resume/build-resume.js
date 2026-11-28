@@ -120,21 +120,35 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
+        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces, now also leading CI/CD migration and application security remediation at enterprise scale. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
       ),
     ],
   }),
 
   heading("WORK EXPERIENCE"),
   ...entry(
-    "Scandiweb",
-    "Remote · Riga, Latvia",
-    [
-      ["Senior Web Developer", "July 2024 – Present"],
-      ["Web Developer", "March 2022 – February 2024"],
-    ],
+    "PT Freeport Indonesia",
+    "Jakarta, Indonesia",
+    [["Application Infrastructure Engineer", "June 2025 – Present"]],
     true,
   ),
+  bullet(
+    "Led the Azure DevOps-to-GitHub migration team: planned the move of 500+ repositories, reported progress, kept deliverables on schedule and established a new CI/CD standard.",
+  ),
+  bullet(
+    "Migrated 500+ code repositories with their CI/CD pipelines, using automation scripts to install CI/CD for 300+ applications across IaaS, PaaS and on-premises environments.",
+  ),
+  bullet(
+    "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
+  ),
+  bullet(
+    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, increasing remediation output by 300% and effectively resolving 70% of vulnerability items.",
+  ),
+
+  ...entry("Scandiweb", "Remote · Riga, Latvia", [
+    ["Senior Web Developer", "July 2024 – Present"],
+    ["Web Developer", "March 2022 – February 2024"],
+  ]),
   bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
@@ -181,23 +195,6 @@ const children = [
     "Supervised a 4-person development team and prepared the project budget, achieving 90% on-time delivery with Jira Kanban boards and 80% cost savings through GitHub Student Developer Pack benefits.",
   ),
 
-  heading("LEADERSHIP EXPERIENCE"),
-  ...entry(
-    "Test Preparation Indonesian Student Society",
-    "Johor Bahru, Malaysia",
-    [["Event Director", "October 2019 – February 2020"]],
-    true,
-  ),
-  bullet(
-    "Led the event committee and partnered with final-year students to deliver mentoring sessions, with 90% of attendees passing the subject taught.",
-  ),
-  bullet(
-    "Spearheaded event promotion to Indonesian students on campus through Instagram and the campus wall magazine, attracting 100+ registrants and 60+ attendees from the Indonesian student community.",
-  ),
-  bullet(
-    "Mentored first- and second-year students in Digital Logic and Programming Technique, reducing the number of Indonesian students repeating these courses by 80%.",
-  ),
-
   heading("EDUCATION"),
   ...entry(
     "University Technology of Malaysia",
@@ -213,9 +210,6 @@ const children = [
   bullet(
     t("Awards: ", { bold: true }),
     "International Scholar Award, Faculty of Computing (2022); Dean’s List Awardee; Highest Distinction Student, Perhimpunan Pelajar Indonesia UTM (2021 & 2022); Karawang Scholarship Awardee.",
-  ),
-  bullet(
-    "Authored the Software Design Document (package, component and sequence diagrams), Software Requirements Document (requirements elicitation) and Software Testing Document (black-box testing) for the PPI Edufest website procurement.",
   ),
 
   heading("CERTIFICATIONS"),
@@ -234,10 +228,10 @@ const children = [
     ),
   ),
 
-  heading("SKILLS, LANGUAGES & INTERESTS"),
+  heading("SKILLS & LANGUAGES"),
   line(
     "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | Linux | Nginx | Jira | Java | C++",
+    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Azure DevOps | Linux | Nginx | Jira | Java | C++",
   ),
   line(
     "Soft Skills",
@@ -246,10 +240,6 @@ const children = [
   line(
     "Languages",
     "English (business level; 4+ years with an EU-based company), Indonesian (native), Japanese (basic)",
-  ),
-  line(
-    "Interests",
-    "Mobile and Web Development, Mentoring, Traveling, Gaming, Learning New Things",
   ),
 ];
 

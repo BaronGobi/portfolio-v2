@@ -3,6 +3,19 @@ import type { Education, Experience } from "./types";
 /** Professional experience, newest first. */
 export const workExperience: Experience[] = [
   {
+    company: "PT Freeport Indonesia",
+    location: "Jakarta, Indonesia",
+    positions: [
+      { title: "Application Infrastructure Engineer", start: "2025-06", end: null },
+    ],
+    tasks: [
+      "Led the Azure DevOps-to-GitHub migration team: planned the move of 500+ repositories, reported progress, kept deliverables on schedule and established a new CI/CD standard.",
+      "Migrated 500+ code repositories with their CI/CD pipelines, using automation scripts to install CI/CD for 300+ applications across IaaS, PaaS and on-premises environments.",
+      "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
+      "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, increasing remediation output by 300% and effectively resolving 70% of vulnerability items.",
+    ],
+  },
+  {
     company: "Scandiweb",
     location: "Remote · Riga, Latvia",
     positions: [

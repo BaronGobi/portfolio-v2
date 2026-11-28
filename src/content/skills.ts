@@ -47,6 +47,16 @@ export const techSkills: SkillCategory[] = [
     ],
   },
   {
+    category: "DevOps and Security",
+    skills: [
+      "GitHub Actions",
+      "GitHub Advanced Security",
+      "GitHub Copilot",
+      "Azure DevOps",
+      "CI/CD",
+    ],
+  },
+  {
     category: "Design and Prototyping",
     skills: ["Responsive Design", "Figma", "Bootstrap Studio"],
   },

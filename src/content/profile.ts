@@ -27,7 +27,7 @@ export const profile = {
   about: [
     {
       label: "Now",
-      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia.",
+      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia. Since June 2025 I've also been an Application Infrastructure Engineer at PT Freeport Indonesia, leading its move from Azure DevOps to GitHub and its security remediation work.",
     },
     {
       label: "Before",
