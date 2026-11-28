@@ -110,7 +110,7 @@ const children = [
       sep(),
       link("GitHub", "https://github.com/Barongobber"),
       sep(),
-      t("+81 70-9046-2369"),
+      t("+62 818-0392-6756"),
       sep(),
       link("barongobirn@gmail.com", "mailto:barongobirn@gmail.com"),
     ],
