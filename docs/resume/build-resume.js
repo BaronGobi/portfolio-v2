@@ -142,7 +142,7 @@ const children = [
     "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
   ),
   bullet(
-    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and effectively resolving 70% of vulnerability items.",
+    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
