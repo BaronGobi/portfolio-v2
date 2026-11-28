@@ -18,7 +18,7 @@ export const workExperience: Experience[] = [
       "Optimized the progressive web app (PWA) storefront of a Magento 2 (PHP) application built on ScandiPWA (React), raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
       "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store's customer service team, enabling them to resolve stuck production orders manually.",
       "Leveraged CMA (Create Magento App) to run every Magento 2 dependency, including Redis, Elasticsearch, Nginx and MariaDB, in Docker containers.",
-      "Developed front-end PWA compatibility for third-party Magento extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review and Mageplaza Free Gift, and published the modules on the marketplace.",
+      "Developed front-end PWA compatibility for third-party Magento extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the marketplace.",
       "Leveraged Fastly CDN image optimization to serve images sized for each user's device, improving load time and data efficiency by 5–10%.",
     ],
   },
@@ -49,7 +49,7 @@ export const organizations: Experience[] = [
     location: "Johor Bahru, Malaysia",
     positions: [
       {
-        title: "Director of Event of Computing Test Preparation",
+        title: "Event Director, Computing Test Preparation",
         start: "2019-10",
         end: "2020-02",
       },
@@ -68,7 +68,7 @@ export const education: Education[] = [
     school: "University Technology of Malaysia",
     location: "Johor Bahru, Malaysia",
     start: "2019-02",
-    end: "2024-03",
+    end: "2023-02",
     grade: "3.88/4",
   },
 ];

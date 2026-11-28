@@ -144,7 +144,7 @@ const children = [
     "Leveraged CMA (Create Magento App) to run every Magento 2 dependency, including Redis, Elasticsearch, Nginx and MariaDB, in Docker containers.",
   ),
   bullet(
-    "Developed front-end PWA compatibility for third-party extensions, including Amasty Shop by Brand, Adyen Payment, Amasty Advanced Review and Mageplaza Free Gift, and published the modules on the ",
+    "Developed front-end PWA compatibility for third-party extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the ",
     link("marketplace", "https://marketplace.scandipwa.com/"),
     ".",
   ),
@@ -178,7 +178,7 @@ const children = [
   ...entry(
     "Test Preparation Indonesian Student Society",
     "Johor Bahru, Malaysia",
-    "Director of Event",
+    "Event Director",
     "October 2019 – February 2020",
     true,
   ),
@@ -227,7 +227,7 @@ const children = [
   heading("SKILLS, LANGUAGES & INTERESTS"),
   line(
     "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | MySQL | GraphQL | REST APIs | Git & GitHub | Linux | Nginx | Jira | Java | C++",
+    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | Linux | Nginx | Jira | Java | C++",
   ),
   line(
     "Soft Skills",
