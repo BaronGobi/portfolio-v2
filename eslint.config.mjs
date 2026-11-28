@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Standalone resume generator (Node script, not part of the site).
+    "docs/resume/**",
   ]),
 ]);
 
