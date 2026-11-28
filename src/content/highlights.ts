@@ -51,7 +51,7 @@ export const recognition: Recognition[] = [
     tag: "Sport",
   },
   {
-    title: "Director of Event, Computing Test Preparation",
+    title: "Event Director, Computing Test Preparation",
     detail: "International Student Society of Indonesia UTM, 2019–2020",
     tag: "Leadership",
   },

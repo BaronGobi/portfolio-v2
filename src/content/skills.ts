@@ -21,7 +21,7 @@ export const techSkills: SkillCategory[] = [
   },
   {
     category: "Back-End Development",
-    skills: ["PHP", "Magento 2", "MySQL", "Laravel", "Elasticsearch"],
+    skills: ["PHP", "Magento 2", "MySQL", "Redis", "Laravel", "Elasticsearch"],
   },
   {
     category: "Programming Languages",
