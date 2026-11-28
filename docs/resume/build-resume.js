@@ -150,6 +150,9 @@ const children = [
     ["Web Developer", "March 2022 – February 2024"],
   ]),
   bullet(
+    "Rehired and promoted to Senior Web Developer, rejoining the Magento 2 and ScandiPWA team at a senior level.",
+  ),
+  bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
   bullet(
@@ -164,7 +167,7 @@ const children = [
     ".",
   ),
   bullet(
-    "Leveraged Fastly CDN image optimization to serve images sized for each user’s device, improving load time and data efficiency by 5–10%.",
+    "Leveraged Fastly CDN image optimization to serve device-sized images, improving load time and data efficiency by 5–10%.",
   ),
 
   ...entry("Tomato Co., Ltd.", "Tokyo, Japan", [
