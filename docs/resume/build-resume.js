@@ -34,24 +34,28 @@ const link = (text, href, o = {}) =>
 
 const heading = (text) =>
   new Paragraph({
-    spacing: { before: 120, after: 40 },
+    spacing: { before: 100, after: 40 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: "000000", space: 1 } },
     keepNext: true,
     children: [t(text, { bold: true, size: 22 })],
   });
 
-const entry = (org, place, role, dates, first = false) => [
+// `roles` is a list of [title, dates], newest first: one line each.
+const entry = (org, place, roles, first = false) => [
   new Paragraph({
     tabStops: right,
     spacing: { before: first ? 20 : 80 },
     keepNext: true,
     children: [t(org, { bold: true }), t(`\t${place}`, { bold: true })],
   }),
-  new Paragraph({
-    tabStops: right,
-    keepNext: true,
-    children: [t(role, { italics: true }), t(`\t${dates}`, { italics: true })],
-  }),
+  ...roles.map(
+    ([role, dates]) =>
+      new Paragraph({
+        tabStops: right,
+        keepNext: true,
+        children: [t(role, { italics: true }), t(`\t${dates}`, { italics: true })],
+      }),
+  ),
 ];
 
 const bullet = (...runs) =>
@@ -98,7 +102,7 @@ const children = [
     alignment: AlignmentType.CENTER,
     spacing: { after: 60 },
     children: [
-      t("Tokyo, Japan"),
+      t("Indonesia"),
       sep(),
       link("Portfolio", "https://baron-gobi.vercel.app/"),
       sep(),
@@ -123,17 +127,14 @@ const children = [
 
   heading("WORK EXPERIENCE"),
   ...entry(
-    "Tomato Co., Ltd.",
-    "Tokyo, Japan",
-    "Website Developer",
-    "April 2024 – Present",
+    "Scandiweb",
+    "Remote · Riga, Latvia",
+    [
+      ["Senior Web Developer", "July 2024 – Present"],
+      ["Web Developer", "March 2022 – February 2024"],
+    ],
     true,
   ),
-  bullet(
-    "Completing hands-on Angular training to strengthen front-end development skills.",
-  ),
-
-  ...entry("Scandiweb", "Riga, Latvia", "Web Developer", "March 2022 – February 2024"),
   bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
@@ -152,11 +153,17 @@ const children = [
     "Leveraged Fastly CDN image optimization to serve images sized for each user’s device, improving load time and data efficiency by 5–10%.",
   ),
 
+  ...entry("Tomato Co., Ltd.", "Tokyo, Japan", [
+    ["Website Developer", "April 2024 – June 2024"],
+  ]),
+  bullet(
+    "Completed hands-on Angular training to strengthen front-end development skills.",
+  ),
+
   ...entry(
     "Overseas Indonesian Students’ Association Alliance – Edufest",
     "Jakarta, Indonesia",
-    "Full-Stack Developer & Head of IT Division",
-    "December 2020 – June 2022",
+    [["Full-Stack Developer & Head of IT Division", "December 2020 – June 2022"]],
   ),
   bullet(
     "Initiated the procurement of the Education Festival registration website and integrated it with Google Forms and Google Drive, making the event visible and accessible to people in every region of Indonesia.",
@@ -178,8 +185,7 @@ const children = [
   ...entry(
     "Test Preparation Indonesian Student Society",
     "Johor Bahru, Malaysia",
-    "Event Director",
-    "October 2019 – February 2020",
+    [["Event Director", "October 2019 – February 2020"]],
     true,
   ),
   bullet(
@@ -196,8 +202,12 @@ const children = [
   ...entry(
     "University Technology of Malaysia",
     "Johor Bahru, Malaysia",
-    "Bachelor of Computer Science (Software Engineering), CGPA 3.88/4.00",
-    "February 2019 – February 2023",
+    [
+      [
+        "Bachelor of Computer Science (Software Engineering), CGPA 3.88/4.00",
+        "February 2019 – February 2023",
+      ],
+    ],
     true,
   ),
   bullet(
@@ -235,7 +245,7 @@ const children = [
   ),
   line(
     "Languages",
-    "English (business level; 2 years of work experience in the EU), Indonesian (native), Japanese (basic)",
+    "English (business level; 4+ years with an EU-based company), Indonesian (native), Japanese (basic)",
   ),
   line(
     "Interests",
@@ -275,7 +285,7 @@ const doc = new Document({
       properties: {
         page: {
           size: { width: 12240, height: 15840 },
-          margin: { top: 576, bottom: 460, left: 864, right: 864 },
+          margin: { top: 520, bottom: 460, left: 864, right: 864 },
         },
       },
       children,

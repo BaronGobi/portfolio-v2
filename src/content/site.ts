@@ -18,7 +18,7 @@ export const siteUrl: string =
 export const site = {
   title: `${profile.name} · ${profile.role}`,
   description:
-    "Portfolio of Baron Gobi (Rons), a full-stack web developer and certified Magento 2 developer based in Tokyo. PHP back ends, React front ends, and fast e-commerce.",
+    "Portfolio of Baron Gobi (Rons), a full-stack web developer and certified Magento 2 developer based in Indonesia. PHP back ends, React front ends, and fast e-commerce.",
   keywords: [
     "Baron Gobi",
     "Rons",
@@ -28,7 +28,7 @@ export const site = {
     "React",
     "PHP",
     "Laravel",
-    "Tokyo",
+    "Indonesia",
     "Portfolio",
   ],
 } as const;
