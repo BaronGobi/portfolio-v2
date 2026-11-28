@@ -7,7 +7,7 @@ export const profile = {
   fullName: "Baron Gobi Ramadhan Natanegara",
   nickname: "Rons",
   role: "Full-Stack Web Developer",
-  location: "Indonesia",
+  location: "Jakarta, Indonesia",
   email: "barongobirn@gmail.com",
 
   /** Hero headline. */
@@ -27,7 +27,7 @@ export const profile = {
   about: [
     {
       label: "Now",
-      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Indonesia with the team in Riga, Latvia.",
+      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia.",
     },
     {
       label: "Before",
@@ -58,7 +58,7 @@ export const profile = {
     wordmark: "Baron",
     /** One sentence in the top corner; `trail` is the dimmed ending. */
     lead: "Full-Stack Web Developer and certified Magento 2 professional,",
-    trail: "based in Indonesia.",
+    trail: "based in Jakarta, Indonesia.",
     /** Short list beside the photo, numbered "01/". Keep to three or four. */
     focusAreas: ["Back end", "Front end", "Performance"],
   },

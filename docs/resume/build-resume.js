@@ -102,7 +102,7 @@ const children = [
     alignment: AlignmentType.CENTER,
     spacing: { after: 60 },
     children: [
-      t("Indonesia"),
+      t("Jakarta, Indonesia"),
       sep(),
       link("Portfolio", "https://baron-gobi.vercel.app/"),
       sep(),

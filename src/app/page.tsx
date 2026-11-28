@@ -23,6 +23,7 @@ const personSchema = {
   email: `mailto:${profile.email}`,
   address: {
     "@type": "PostalAddress",
+    addressLocality: "Jakarta",
     addressCountry: "ID",
   },
   sameAs: socials
