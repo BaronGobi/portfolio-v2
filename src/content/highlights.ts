@@ -44,7 +44,7 @@ export const recognition: Recognition[] = [
   },
   {
     title: "Hyvä Certified Associate Developer 2026",
-    detail: "Hyvä Themes, 2026",
+    detail: "Hyvä Themes, September 2026",
     tag: "Certification",
     href: "https://www.credly.com/badges/217c5a7d-92ee-4515-9b36-2d562bc155c6/public_url",
   },

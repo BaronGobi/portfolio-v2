@@ -142,7 +142,7 @@ const children = [
     "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
   ),
   bullet(
-    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, increasing remediation output by 300% and effectively resolving 70% of vulnerability items.",
+    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and effectively resolving 70% of vulnerability items.",
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
@@ -231,7 +231,7 @@ const children = [
     ),
   ),
   bullet(
-    "Hyvä Certified Associate Developer (2026) – ",
+    "Hyvä Certified Associate Developer (September 2026) – ",
     link(
       "View credential",
       "https://www.credly.com/badges/217c5a7d-92ee-4515-9b36-2d562bc155c6/public_url",
