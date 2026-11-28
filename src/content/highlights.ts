@@ -31,16 +31,22 @@ export const stats: Stat[] = [
 
 export const recognition: Recognition[] = [
   {
-    title: "Adobe Certified Professional, Adobe Commerce Developer",
-    detail: "Adobe, August 2023 · valid until September 2028",
+    title: "Adobe Certified Expert, Adobe Commerce Developer",
+    detail: "Adobe, September 2024 · valid until September 2028",
     tag: "Certification",
-    href: "https://certification.adobe.com/credential/verify/e3ca9851-383f-4fd1-90ae-9b5cfb34dd0e/linkedin",
+    href: "https://certification.adobe.com/credential/verify/125b4f29-7eda-4490-a66b-32d5c9c9e647/linkedin",
   },
   {
-    title: "Adobe Certified Professional, Adobe Commerce Front-End Developer",
-    detail: "Adobe, July 2023 · valid until September 2028",
+    title: "Adobe Certified Expert, Adobe Commerce Front-End Developer",
+    detail: "Adobe, April 2025 · valid until September 2028",
     tag: "Certification",
-    href: "https://certification.adobe.com/credential/verify/b0cf3dd2-537b-48a0-9b9c-f64460ee1cf9/linkedin",
+    href: "https://certification.adobe.com/credential/verify/68d9eb90-2463-11f0-9883-42010a40002a/linkedin",
+  },
+  {
+    title: "Hyvä Certified Associate Developer 2026",
+    detail: "Hyvä Themes, 2026",
+    tag: "Certification",
+    href: "https://www.credly.com/badges/217c5a7d-92ee-4515-9b36-2d562bc155c6/public_url",
   },
   {
     title: "Best International Student 2022",

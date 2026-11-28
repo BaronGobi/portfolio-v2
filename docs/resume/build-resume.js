@@ -214,17 +214,24 @@ const children = [
 
   heading("CERTIFICATIONS"),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Front-End Developer (July 2023 – September 2028) – ",
+    "Adobe Certified Expert – Adobe Commerce Developer (September 2024 – September 2028) – ",
     link(
       "View credential",
-      "https://certification.adobe.com/credential/verify/b0cf3dd2-537b-48a0-9b9c-f64460ee1cf9/linkedin",
+      "https://certification.adobe.com/credential/verify/125b4f29-7eda-4490-a66b-32d5c9c9e647/linkedin",
     ),
   ),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Developer (August 2023 – September 2028) – ",
+    "Adobe Certified Expert – Adobe Commerce Front-End Developer (April 2025 – September 2028) – ",
     link(
       "View credential",
-      "https://certification.adobe.com/credential/verify/e3ca9851-383f-4fd1-90ae-9b5cfb34dd0e/linkedin",
+      "https://certification.adobe.com/credential/verify/68d9eb90-2463-11f0-9883-42010a40002a/linkedin",
+    ),
+  ),
+  bullet(
+    "Hyvä Certified Associate Developer (2026) – ",
+    link(
+      "View credential",
+      "https://www.credly.com/badges/217c5a7d-92ee-4515-9b36-2d562bc155c6/public_url",
     ),
   ),
 
@@ -275,7 +282,7 @@ const doc = new Document({
       properties: {
         page: {
           size: { width: 12240, height: 15840 },
-          margin: { top: 520, bottom: 460, left: 864, right: 864 },
+          margin: { top: 432, bottom: 400, left: 864, right: 864 },
         },
       },
       children,
