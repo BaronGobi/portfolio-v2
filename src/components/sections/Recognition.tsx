@@ -38,7 +38,22 @@ export function Recognition() {
                   <span className="block text-xl leading-tight font-medium tracking-tight md:text-2xl">
                     {item.title}
                   </span>
-                  <span className="mt-1.5 block text-sm text-muted">{item.detail}</span>
+                  <span className="mt-1.5 block text-sm text-muted">
+                    {item.detail}
+                    {item.href && (
+                      <>
+                        {" · "}
+                        <a
+                          href={item.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline underline-offset-4 transition-colors hover:text-accent"
+                        >
+                          Verify credential
+                        </a>
+                      </>
+                    )}
+                  </span>
                 </span>
                 <span className="col-start-2 eyebrow text-accent sm:col-start-3">
                   {item.tag}

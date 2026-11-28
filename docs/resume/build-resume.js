@@ -214,17 +214,17 @@ const children = [
 
   heading("CERTIFICATIONS"),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Front-End Developer (July 2023) – ",
+    "Adobe Certified Professional – Adobe Commerce Front-End Developer (July 2023 – September 2028) – ",
     link(
       "View credential",
-      "https://www.credly.com/badges/5a242698-e37b-4e29-b1ab-9e496b6ff166/public_url",
+      "https://certification.adobe.com/credential/verify/b0cf3dd2-537b-48a0-9b9c-f64460ee1cf9/linkedin",
     ),
   ),
   bullet(
-    "Adobe Certified Professional – Adobe Commerce Developer (August 2023) – ",
+    "Adobe Certified Professional – Adobe Commerce Developer (August 2023 – September 2028) – ",
     link(
       "View credential",
-      "https://www.credly.com/badges/437401c2-d4fb-4a80-8e99-1c897d59159d/public_url",
+      "https://certification.adobe.com/credential/verify/e3ca9851-383f-4fd1-90ae-9b5cfb34dd0e/linkedin",
     ),
   ),
 

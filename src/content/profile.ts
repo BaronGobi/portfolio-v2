@@ -15,7 +15,7 @@ export const profile = {
 
   /** Opening paragraph of the About section. */
   intro:
-    "Heyyo! Call me Baron or Rons, a certified Professional Magento 2 Developer with a huge amount of experience developing both back end and front end using PHP and JS (React).",
+    "Heyyo! Call me Baron or Rons, an Adobe-certified Magento 2 (Adobe Commerce) developer with a huge amount of experience developing both back end and front end using PHP and JS (React).",
 
   introDetail:
     "Building PHP-based websites and React interfaces is my main weapon. Understanding what users want through requirements elicitation, documenting their needs, planning, designing software system requirements, and meeting their expectations is all in a day's work.",

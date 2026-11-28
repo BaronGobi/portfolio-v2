@@ -89,6 +89,8 @@ export type Recognition = {
   detail: string;
   /** Small tag on the right, e.g. "Award". */
   tag: string;
+  /** Optional link to verify it, e.g. a credential page. */
+  href?: string;
 };
 
 export type Stat = {

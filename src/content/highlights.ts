@@ -31,9 +31,16 @@ export const stats: Stat[] = [
 
 export const recognition: Recognition[] = [
   {
-    title: "Certified Professional Magento 2 Developer",
-    detail: "Back end and front end, with PHP and JS (React)",
+    title: "Adobe Certified Professional, Adobe Commerce Developer",
+    detail: "Adobe, August 2023 · valid until September 2028",
     tag: "Certification",
+    href: "https://certification.adobe.com/credential/verify/e3ca9851-383f-4fd1-90ae-9b5cfb34dd0e/linkedin",
+  },
+  {
+    title: "Adobe Certified Professional, Adobe Commerce Front-End Developer",
+    detail: "Adobe, July 2023 · valid until September 2028",
+    tag: "Certification",
+    href: "https://certification.adobe.com/credential/verify/b0cf3dd2-537b-48a0-9b9c-f64460ee1cf9/linkedin",
   },
   {
     title: "Best International Student 2022",
