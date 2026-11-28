@@ -23,7 +23,7 @@ export const workExperience: Experience[] = [
       { title: "Web Developer", start: "2022-03", end: "2024-02" },
     ],
     tasks: [
-      "Rehired and promoted to Senior Web Developer, rejoining the Magento 2 and ScandiPWA team at a senior level.",
+      "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
       "Optimized the progressive web app (PWA) storefront of a Magento 2 (PHP) application built on ScandiPWA (React), raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
       "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store's customer service team, enabling them to resolve stuck production orders manually.",
       "Leveraged CMA (Create Magento App) to run every Magento 2 dependency, including Redis, Elasticsearch, Nginx and MariaDB, in Docker containers.",

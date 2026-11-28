@@ -150,7 +150,7 @@ const children = [
     ["Web Developer", "March 2022 – February 2024"],
   ]),
   bullet(
-    "Rehired and promoted to Senior Web Developer, rejoining the Magento 2 and ScandiPWA team at a senior level.",
+    "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
   ),
   bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
