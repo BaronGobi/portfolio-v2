@@ -120,7 +120,7 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces, now also leading CI/CD migration and application security remediation at enterprise scale. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
+        "Senior engineer with 4+ years spanning e-commerce to enterprise infrastructure, currently building Adobe Commerce storefronts at Scandiweb while strengthening DevSecOps at PT Freeport Indonesia. Focused on AI automation that takes manual work off engineers, built for teams to keep using long after launch. Works comfortably across cultures, with teams in Latvia and Japan plus a degree from Malaysia.",
       ),
     ],
   }),
@@ -144,6 +144,9 @@ const children = [
   bullet(
     "Built an AI agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
   ),
+  bullet(
+    "Drove adoption across the PTFI MIS team in Jakarta with a hands-on workshop and AI guidelines for every release.",
+  ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
     ["Senior Web Developer", "July 2024 – Present"],
@@ -156,10 +159,10 @@ const children = [
     "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
   ),
   bullet(
-    "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
+    "Rebuilt a teak furniture retailer’s storefront on Hyvä (Magento 2), restyling 100+ pages for mobile, tablet and desktop and rebuilding the core shopping journey: category, product, cart, checkout and wishlist.",
   ),
   bullet(
-    "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store’s customer service team, enabling them to resolve stuck production orders manually.",
+    "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
   bullet(
     "Developed front-end PWA compatibility for third-party extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the ",
@@ -241,7 +244,7 @@ const children = [
   heading("SKILLS & LANGUAGES"),
   line(
     "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Azure DevOps | Linux | Nginx | Jira | Java | C++",
+    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Claude | Hermes | Docker | Azure & Azure DevOps | Linux | Nginx | Jira | Java | C++",
   ),
   line(
     "Soft Skills",

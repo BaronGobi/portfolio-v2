@@ -16,3 +16,9 @@ deploys straight to production on Vercel.
 - Wait for CI on the pull request to pass. Merge only through the pull request
   (on GitHub or with `gh pr merge`), and only when the user says to ship it.
 - This applies to every change, including small fixes and docs-only edits.
+
+## Show the resume PDF before committing it
+
+Whenever `public/Baron-Resume.pdf` is regenerated, send the new PDF to the user
+(SendUserFile) and wait for their approval before committing or pushing it.
+Confirm it is still one page first.

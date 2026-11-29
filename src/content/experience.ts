@@ -13,6 +13,7 @@ export const workExperience: Experience[] = [
       "Migrated 500+ code repositories with their CI/CD pipelines, using automation scripts to install CI/CD for 300+ applications across IaaS, PaaS and on-premises environments.",
       "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
       "Built an AI agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
+      "Drove adoption across the PTFI MIS team in Jakarta with a hands-on workshop and AI guidelines for every release.",
     ],
   },
   {
@@ -25,8 +26,8 @@ export const workExperience: Experience[] = [
     tasks: [
       "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
       "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
+      "Rebuilt a teak furniture retailer's storefront on Hyvä (Magento 2), restyling 100+ pages for mobile, tablet and desktop and rebuilding the core shopping journey: category, product, cart, checkout and wishlist.",
       "Optimized the progressive web app (PWA) storefront of a Magento 2 (PHP) application built on ScandiPWA (React), raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
-      "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store's customer service team, enabling them to resolve stuck production orders manually.",
       "Developed front-end PWA compatibility for third-party Magento extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the marketplace.",
       "Leveraged Fastly CDN image optimization to serve images sized for each user's device, improving load time and data efficiency by 5–10%.",
     ],

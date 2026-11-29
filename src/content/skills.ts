@@ -51,10 +51,14 @@ export const techSkills: SkillCategory[] = [
     skills: [
       "GitHub Actions",
       "GitHub Advanced Security",
-      "GitHub Copilot",
+      "Azure",
       "Azure DevOps",
       "CI/CD",
     ],
+  },
+  {
+    category: "AI and Automation",
+    skills: ["Claude", "GitHub Copilot", "Hermes"],
   },
   {
     category: "Design and Prototyping",
