@@ -3,29 +3,28 @@ import type { Recognition, Stat, Testimonial } from "./types";
 /** "In numbers" band. Every figure comes from the experience and education copy. */
 export const stats: Stat[] = [
   {
+    value: 15000,
+    suffix: "+",
+    label: "Vulnerabilities remediated",
+    detail: "Across PT Freeport Indonesia's repositories, Critical and High first.",
+  },
+  {
+    value: 500,
+    suffix: "+",
+    label: "Repositories migrated",
+    detail: "From Azure DevOps to GitHub, with their CI/CD pipelines.",
+  },
+  {
+    value: 300,
+    suffix: "%",
+    label: "More fixes with AI",
+    detail: "From a GitHub Copilot workflow that submits fixes on its own.",
+  },
+  {
     value: 90,
     suffix: "+",
     label: "PageSpeed score",
     detail: "Up from 65+ on a Magento 2 PWA, for mobile and desktop.",
-  },
-  {
-    value: 8000,
-    suffix: "+",
-    label: "Registrants",
-    detail: "Recorded by the PPI Edufest registration platform.",
-  },
-  {
-    value: 100,
-    suffix: "+",
-    label: "Speakers hosted",
-    detail: "Across 40+ agendas on a single event website.",
-  },
-  {
-    value: 3.88,
-    decimals: 2,
-    suffix: "/4",
-    label: "GPA",
-    detail: "B.Cs. in Software Engineering, on the dean's list every semester.",
   },
 ];
 

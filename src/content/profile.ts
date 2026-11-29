@@ -15,10 +15,10 @@ export const profile = {
 
   /** Opening paragraph of the About section. */
   intro:
-    "Heyyo! Call me Baron or Rons, an Adobe-certified Magento 2 (Adobe Commerce) developer with a huge amount of experience developing both back end and front end using PHP and JS (React).",
+    "Heyyo! Call me Baron or Rons, a senior engineer who ships Adobe Commerce storefronts, secures enterprise pipelines and builds AI automation that teams actually use.",
 
   introDetail:
-    "Building PHP-based websites and React interfaces is my main weapon. Understanding what users want through requirements elicitation, documenting their needs, planning, designing software system requirements, and meeting their expectations is all in a day's work.",
+    "Magento 2, Hyvä and React are my home turf; GitHub, CI/CD and AI agents are my newer weapons. Understanding what users want, documenting their needs, planning the system and meeting their expectations is all in a day's work.",
 
   /**
    * Longer About copy. Each paragraph has a short label that is shown next to
@@ -27,7 +27,7 @@ export const profile = {
   about: [
     {
       label: "Now",
-      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia. Since June 2025 I've also been an Application Infrastructure Engineer at PT Freeport Indonesia, leading its move from Azure DevOps to GitHub and its security remediation work.",
+      text: "I'm back at Scandiweb as a Senior Web Developer in its Service Cloud team, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia. Since June 2025 I've also been an Application Infrastructure Engineer at PT Freeport Indonesia, where I helped move 500+ repositories from Azure DevOps to GitHub and built an AI workflow that fixes security vulnerabilities for the whole MIS team.",
     },
     {
       label: "Before",
@@ -57,10 +57,10 @@ export const profile = {
     /** The big word across the bottom of the photo. */
     wordmark: "Baron",
     /** One sentence in the top corner; `trail` is the dimmed ending. */
-    lead: "Full-Stack Web Developer and certified Magento 2 professional,",
+    lead: "Senior engineer, Adobe- and Hyvä-certified,",
     trail: "based in Jakarta, Indonesia.",
     /** Short list beside the photo, numbered "01/". Keep to three or four. */
-    focusAreas: ["Back end", "Front end", "Performance"],
+    focusAreas: ["Adobe Commerce", "DevSecOps", "AI automation"],
   },
 
   resume: {
