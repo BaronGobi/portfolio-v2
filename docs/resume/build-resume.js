@@ -156,10 +156,10 @@ const children = [
     "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
   ),
   bullet(
-    "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
+    "Rebuilt a teak furniture retailer’s storefront on Hyvä (Magento 2), restyling 100+ pages for mobile, tablet and desktop and rebuilding the core shopping journey: category, product, cart, checkout and wishlist.",
   ),
   bullet(
-    "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store’s customer service team, enabling them to resolve stuck production orders manually.",
+    "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
   bullet(
     "Developed front-end PWA compatibility for third-party extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the ",
