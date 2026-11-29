@@ -120,7 +120,7 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Adobe-certified Magento developer experienced in optimizing website performance, integrating third-party applications via APIs and building user interfaces, now also leading CI/CD migration and application security remediation at enterprise scale. Tech-savvy, ambitious and quick to seize new opportunities, with a strong record of teamwork and project leadership. Seeking a web development role to deepen my expertise and make a meaningful impact on the team and company.",
+        "Senior engineer who builds AI automation that teams actually adopt. At PT Freeport Indonesia, led the remediation of 15,000+ security vulnerabilities and the move of 500+ repositories to GitHub, then built a GitHub Copilot agent that raised fix output by 300% and is now used across the MIS team. At Scandiweb, delivers Adobe Commerce storefronts and runs a 24/7 AI system that ships code changes straight from a phone.",
       ),
     ],
   }),
@@ -143,6 +143,9 @@ const children = [
   ),
   bullet(
     "Built an AI agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
+  ),
+  bullet(
+    "Drove adoption across the PTFI MIS team in Jakarta with a hands-on workshop and AI guidelines for every release.",
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
@@ -241,7 +244,7 @@ const children = [
   heading("SKILLS & LANGUAGES"),
   line(
     "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Azure DevOps | Linux | Nginx | Jira | Java | C++",
+    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Claude | Hermes | Docker | Azure & Azure DevOps | Linux | Nginx | Jira | Java | C++",
   ),
   line(
     "Soft Skills",
