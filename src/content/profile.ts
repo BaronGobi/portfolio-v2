@@ -15,10 +15,10 @@ export const profile = {
 
   /** Opening paragraph of the About section. */
   intro:
-    "Heyyo! Call me Baron or Rons, an Adobe-certified Magento 2 (Adobe Commerce) developer with a huge amount of experience developing both back end and front end using PHP and JS (React).",
+    "Heyyo! Call me Baron or Rons. I\u00a0build Adobe Commerce storefronts, harden enterprise code and put AI to work on the jobs nobody wants.",
 
   introDetail:
-    "Building PHP-based websites and React interfaces is my main weapon. Understanding what users want through requirements elicitation, documenting their needs, planning, designing software system requirements, and meeting their expectations is all in a day's work.",
+    "Magento 2, Hyvä and React are where I grew up. GitHub, CI/CD and AI agents are where I'm pushing next. Whatever the stack, every job starts the same way: find out what people actually need, pin it down on paper, then ship something that clears the bar.",
 
   /**
    * Longer About copy. Each paragraph has a short label that is shown next to
@@ -27,19 +27,19 @@ export const profile = {
   about: [
     {
       label: "Now",
-      text: "I'm back at Scandiweb as a Senior Web Developer, working remotely from Jakarta, Indonesia, with the team in Riga, Latvia. Since June 2025 I've also been an Application Infrastructure Engineer at PT Freeport Indonesia, leading its move from Azure DevOps to GitHub and its security remediation work.",
+      text: "These days I wear two hats. At Scandiweb, I'm back as a Senior Web Developer in the Service Cloud team, working from Jakarta, Indonesia, with colleagues in Riga, Latvia. At PT Freeport Indonesia, I've helped move 500+ repositories off Azure DevOps onto GitHub and built an AI workflow that hunts down security flaws and patches them for the whole MIS team.",
     },
     {
       label: "Before",
-      text: "I hold a B.Cs. in Software Engineering from the University Technology of Malaysia. Before rejoining, I spent three months as a website developer in Tokyo, after two years as an e-commerce web developer at Scandiweb. My tasks were mostly about integrating third-party apps, slicing interfaces, and improving website performance. So dealing with APIs for integration, front-end tasks, and paying attention to the details are my daily activities.",
+      text: "I earned my B.Cs. in Software Engineering at the University Technology of Malaysia, then spent two years as an e-commerce developer at Scandiweb, followed by a three-month stint building websites in Tokyo. Most days meant wiring up third-party apps through APIs, turning designs into pixel-perfect interfaces and squeezing more speed out of every page. The details are where I live.",
     },
     {
       label: "Off screen",
-      text: "Outside of coding, I was actively involved in the community during my undergraduate studies, which made me realize how important broad and diverse connections abroad are as an asset for the future. I also play badminton two to three times a week to stay healthy, and surprisingly managed to secure a runner-up position in one of my university's competitions.",
+      text: "Studying abroad taught me that a wide, diverse network is one of the best investments you can make, so I threw myself into the student community. Away from the keyboard you'll find me on a badminton court two or three times a week; I even snatched a runner-up finish in a university tournament.",
     },
     {
       label: "Drive",
-      text: "Craving something new and achieving more than expected are my big punches. That is what I am always trying to be. As evidence, although maintaining a GPA above 3.5 was hard, I still made the dean's list every semester while leading the IT division of the Overseas Indonesian Students' Association Alliance (OISAA), a non-profit organization. On top of that, I secured an award from the faculty as their best international student of 2022. That was a remarkable journey for me.",
+      text: "I'm at my best when I'm learning something new and beating the brief. At university that meant holding a GPA above 3.5 and making the dean's list every semester while running the IT division of the Overseas Indonesian Students' Association Alliance (OISAA), a non-profit. The faculty then named me its best international student of 2022, a moment I still smile about.",
     },
   ],
 
@@ -57,10 +57,10 @@ export const profile = {
     /** The big word across the bottom of the photo. */
     wordmark: "Baron",
     /** One sentence in the top corner; `trail` is the dimmed ending. */
-    lead: "Full-Stack Web Developer and certified Magento 2 professional,",
+    lead: "Senior engineer, Adobe- and Hyvä-certified,",
     trail: "based in Jakarta, Indonesia.",
     /** Short list beside the photo, numbered "01/". Keep to three or four. */
-    focusAreas: ["Back end", "Front end", "Performance"],
+    focusAreas: ["Adobe Commerce", "DevSecOps", "AI automation"],
   },
 
   resume: {
