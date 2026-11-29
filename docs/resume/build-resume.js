@@ -120,7 +120,7 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Senior engineer with 4+ years spanning e-commerce to enterprise infrastructure, currently building Adobe Commerce storefronts at Scandiweb while leading DevSecOps at PT Freeport Indonesia. Focused on AI automation that takes manual work off engineers, built for teams to keep using long after launch. Works comfortably across cultures, with teams in Latvia and Japan plus a degree from Malaysia.",
+        "Senior engineer with 4+ years spanning e-commerce to enterprise infrastructure, currently building Adobe Commerce storefronts at Scandiweb while strengthening DevSecOps at PT Freeport Indonesia. Focused on AI automation that takes manual work off engineers, built for teams to keep using long after launch. Works comfortably across cultures, with teams in Latvia and Japan plus a degree from Malaysia.",
       ),
     ],
   }),
