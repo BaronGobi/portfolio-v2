@@ -120,7 +120,7 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Senior engineer who builds AI automation that teams actually adopt. At PT Freeport Indonesia, led the remediation of 15,000+ security vulnerabilities and the move of 500+ repositories to GitHub, then built a GitHub Copilot agent that raised fix output by 300% and is now used across the MIS team. At Scandiweb, delivers Adobe Commerce storefronts and runs a 24/7 AI system that ships code changes straight from a phone.",
+        "Senior engineer with 4+ years in e-commerce and enterprise infrastructure, currently holding two roles: building Adobe Commerce storefronts at Scandiweb and running CI/CD and application security at PT Freeport Indonesia. Focused on AI automation that takes manual work off engineers and that teams keep using after launch. Works comfortably across cultures, with teams in Latvia and Japan and a degree from Malaysia.",
       ),
     ],
   }),
