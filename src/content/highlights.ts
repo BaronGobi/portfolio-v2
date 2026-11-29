@@ -55,7 +55,8 @@ export const recognition: Recognition[] = [
   },
   {
     title: "Dean's List, every semester",
-    detail: "While maintaining a GPA above 3.5 and serving in a non-profit",
+    detail:
+      "While maintaining a GPA above 3.5 and leading the IT division of the Overseas Indonesian Students' Association Alliance (OISAA)",
     tag: "Academic",
   },
   {

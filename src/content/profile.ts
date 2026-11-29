@@ -39,7 +39,7 @@ export const profile = {
     },
     {
       label: "Drive",
-      text: "Craving something new and achieving more than expected are my big punches. That is what I am always trying to be. As evidence, although maintaining a GPA above 3.5 was hard, I still made the dean's list every semester while being involved in a non-profit organization. On top of that, I secured an award from the faculty as their best international student of 2022. That was a remarkable journey for me.",
+      text: "Craving something new and achieving more than expected are my big punches. That is what I am always trying to be. As evidence, although maintaining a GPA above 3.5 was hard, I still made the dean's list every semester while leading the IT division of the Overseas Indonesian Students' Association Alliance (OISAA), a non-profit organization. On top of that, I secured an award from the faculty as their best international student of 2022. That was a remarkable journey for me.",
     },
   ],
 
