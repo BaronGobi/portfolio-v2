@@ -142,7 +142,7 @@ const children = [
     "Led the GitHub Advanced Security (GHAS) team in remediating 15,000+ vulnerabilities, prioritizing Critical and High severity findings, and delivered regular progress reports to executive management.",
   ),
   bullet(
-    "Built an agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
+    "Built an AI agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
@@ -153,13 +153,13 @@ const children = [
     "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
   ),
   bullet(
+    "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
+  ),
+  bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
   bullet(
     "Built a stuck-order reminder feature in Magento 2 (PHP) that emails the store’s customer service team, enabling them to resolve stuck production orders manually.",
-  ),
-  bullet(
-    "Leveraged CMA (Create Magento App) to run every Magento 2 dependency, including Redis, Elasticsearch, Nginx and MariaDB, in Docker containers.",
   ),
   bullet(
     "Developed front-end PWA compatibility for third-party extensions, including Amasty Shop by Brand, Amasty Product Labels, Amasty Advanced Review, Adyen Payment and Mageplaza Free Gift, and published the modules on the ",
