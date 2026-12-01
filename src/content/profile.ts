@@ -18,7 +18,7 @@ export const profile = {
     "Heyyo! Call me Baron or Rons. I\u00a0build Adobe Commerce storefronts, harden enterprise code and put AI to work on the jobs nobody wants.",
 
   introDetail:
-    "Magento 2, Hyvä and React are where I grew up. GitHub, CI/CD and AI agents are where I'm pushing next. Whatever the stack, every job starts the same way: find out what people actually need, pin it down on paper, then ship something that clears the bar.",
+    "Magento 2, Hyvä and React are where I grew up. AI is where I'm heading: my agents already patch real security flaws and ship real code, and I want AI engineering at the heart of what I do next. Whatever the stack, it starts the same way: find out what people actually need, then ship something that clears the bar.",
 
   /**
    * Longer About copy. Each paragraph has a short label that is shown next to
