@@ -2,6 +2,44 @@ import type { Project } from "./types";
 
 export const projects: Project[] = [
   {
+    slug: "country-casual-teak-hyva",
+    title: "Hyvä Storefront Rebuild on Country Casual Teak",
+    shortTitle: "Country Casual Teak",
+    kind: "E-commerce · Magento 2 · Hyvä",
+    summary:
+      "Rebuilding the category and product listing pages of a Magento 2 furniture store on Hyvä, from templates and filters to infinite scroll, as part of a 100+ page redesign.",
+    description: [
+      "Country Casual Teak, an outdoor furniture brand selling since 1977, moved its Magento 2 storefront from the default Luma theme to Hyvä. I rebuilt its category and product listing pages from the ground up: the page templates, breadcrumbs, the subcategory slider, the filters and their dropdowns, Show More and infinite scroll, and content blocks such as Our Quality and Teak Care.",
+      "Every page was matched to the Figma design at four breakpoints, from 320px phones to 1440px desktops, following ADA accessibility practices. Product cards gained a second image that flips in on hover, with image sizes reworked across category, listing and product pages. I also automated the rollout so each code release applied the new styles to every category and listing page and cleared out the old content, then tuned those pages for search.",
+      "Beyond the listing pages, I worked across the wider redesign: add-to-cart popups for simple and configurable products, including resolving a conflict between the Amasty and Mageplaza extensions, the wishlist, the product image gallery with Vimeo video, and the restyling of 100+ content, cart, checkout and account pages.",
+    ],
+    image: {
+      src: "/images/projects/country-casual-teak.webp",
+      alt: "Screenshot of the Country Casual Teak Dining category page, with breadcrumbs, a subcategory slider and filters",
+      width: 1440,
+      height: 1200,
+    },
+    technologies: [
+      "Magento 2",
+      "Hyvä",
+      "PHP",
+      "Tailwind CSS",
+      "Alpine.js",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "MySQL",
+      "Docker",
+      "Figma",
+    ],
+    links: [
+      {
+        label: "Visit Website",
+        href: "https://www.countrycasualteak.com/dining",
+      },
+    ],
+  },
+  {
     slug: "rareseeds-amasty-advanced-review",
     title: "Amasty Advanced Review Integration on Rareseeds",
     shortTitle: "Rareseeds Reviews",

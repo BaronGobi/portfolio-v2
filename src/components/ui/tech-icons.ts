@@ -1,4 +1,5 @@
 import {
+  siAlpinedotjs,
   siAngular,
   siBootstrap,
   siCplusplus,
@@ -22,6 +23,7 @@ import {
   siReact,
   siRedis,
   siSass,
+  siTailwindcss,
   siTypescript,
   siUbuntu,
   siWordpress,
@@ -46,6 +48,8 @@ export const brandIcons: Record<string, SimpleIcon> = {
   bootstrap: siBootstrap,
   "bootstrap studio": siBootstrap,
   scss: siSass,
+  "tailwind css": siTailwindcss,
+  "alpine.js": siAlpinedotjs,
   php: siPhp,
   laravel: siLaravel,
   mysql: siMysql,
