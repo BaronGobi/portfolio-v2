@@ -27,7 +27,7 @@ export const profile = {
   about: [
     {
       label: "Now",
-      text: "These days I wear two hats. At Scandiweb, I'm back as a Senior Web Developer in the Service Cloud team, working from Jakarta, Indonesia, with colleagues in Riga, Latvia. At PT Freeport Indonesia, I've helped move 500+ repositories off Azure DevOps onto GitHub and built an AI workflow that hunts down security flaws and patches them for the whole MIS team.",
+      text: "These days I wear two hats. At Scandiweb, I'm back as a freelance Senior Web Developer in the Service Cloud team, working from Jakarta, Indonesia, with colleagues in Riga, Latvia. At PT Freeport Indonesia, I've helped move 500+ repositories off Azure DevOps onto GitHub and built an AI workflow that hunts down security flaws and patches them for the whole MIS team.",
     },
     {
       label: "Before",

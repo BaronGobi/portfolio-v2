@@ -20,11 +20,11 @@ export const workExperience: Experience[] = [
     company: "Scandiweb",
     location: "Remote · Riga, Latvia",
     positions: [
-      { title: "Senior Web Developer", start: "2024-07", end: null },
+      { title: "Senior Web Developer (Freelance)", start: "2024-07", end: null },
       { title: "Web Developer", start: "2022-03", end: "2024-02" },
     ],
     tasks: [
-      "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
+      "Rehired on a freelance basis and promoted to Senior Web Developer in the Service Cloud team.",
       "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
       "Rebuilt a teak furniture retailer's storefront on Hyvä (Magento 2), restyling 100+ pages for mobile, tablet and desktop and rebuilding the core shopping journey: category, product, cart, checkout and wishlist.",
       "Optimized the progressive web app (PWA) storefront of a Magento 2 (PHP) application built on ScandiPWA (React), raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",

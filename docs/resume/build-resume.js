@@ -149,11 +149,11 @@ const children = [
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
-    ["Senior Web Developer", "July 2024 – Present"],
+    ["Senior Web Developer (Freelance)", "July 2024 – Present"],
     ["Web Developer", "March 2022 – February 2024"],
   ]),
   bullet(
-    "Rehired and promoted to Senior Web Developer, rejoining the company in its Service Cloud team.",
+    "Rehired on a freelance basis and promoted to Senior Web Developer in the Service Cloud team.",
   ),
   bullet(
     "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
