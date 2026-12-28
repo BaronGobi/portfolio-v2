@@ -17,11 +17,14 @@ export const techSkills: SkillCategory[] = [
       "jQuery",
       "Angular",
       "SCSS",
+      "Tailwind CSS",
+      "Alpine.js",
+      "Hyvä",
     ],
   },
   {
     category: "Back-End Development",
-    skills: ["PHP", "Magento 2", "MySQL", "Redis", "Laravel", "Elasticsearch"],
+    skills: ["PHP", "Magento 2", "MySQL", "Redis", "Laravel", "Elasticsearch", "GraphQL"],
   },
   {
     category: "Programming Languages",
@@ -54,6 +57,8 @@ export const techSkills: SkillCategory[] = [
       "Azure",
       "Azure DevOps",
       "CI/CD",
+      "Nginx",
+      "Fastly CDN",
     ],
   },
   {

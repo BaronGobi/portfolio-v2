@@ -21,7 +21,7 @@ const {
 
 const dir = __dirname;
 const FONT = "Times New Roman";
-const BODY = 20; // 10pt
+const BODY = 21; // 10.5pt
 const WIDTH = 12240 - 2 * 864; // letter, 0.6" side margins
 const right = [{ type: TabStopType.RIGHT, position: WIDTH }];
 
@@ -34,10 +34,10 @@ const link = (text, href, o = {}) =>
 
 const heading = (text) =>
   new Paragraph({
-    spacing: { before: 100, after: 40 },
+    spacing: { before: 180, after: 60 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: "000000", space: 1 } },
     keepNext: true,
-    children: [t(text, { bold: true, size: 22 })],
+    children: [t(text, { bold: true, size: 23 })],
   });
 
 // `roles` is a list of [title, dates], newest first: one line each.
@@ -58,11 +58,20 @@ const entry = (org, place, roles, first = false) => [
   ),
 ];
 
+// A further role under the same employer, shown above its own bullets.
+const role = (title, dates) =>
+  new Paragraph({
+    tabStops: right,
+    spacing: { before: 60 },
+    keepNext: true,
+    children: [t(title, { italics: true }), t(`\t${dates}`, { italics: true })],
+  });
+
 const bullet = (...runs) =>
   new Paragraph({
     numbering: { reference: "dots", level: 0 },
     alignment: AlignmentType.JUSTIFIED,
-    spacing: { after: 0 },
+    spacing: { after: 20 },
     children: runs.map((r) => (typeof r === "string" ? t(r) : r)),
   });
 
@@ -120,7 +129,7 @@ const children = [
     spacing: { after: 40 },
     children: [
       t(
-        "Senior engineer with 4+ years spanning e-commerce to enterprise infrastructure, currently building Adobe Commerce storefronts at Scandiweb while strengthening DevSecOps at PT Freeport Indonesia. Already ships AI automation that teams use every day, and now aims to put AI engineering at the heart of the next chapter. Works comfortably across cultures, with teams in Latvia and Japan plus a degree from Malaysia.",
+        "Adobe- and Hyvä-certified senior engineer with 4+ years spanning e-commerce to enterprise infrastructure, currently building Adobe Commerce storefronts at Scandiweb while strengthening DevSecOps at PT Freeport Indonesia. Already ships AI automation that teams use every day, and now aims to put AI engineering at the heart of the next chapter. Works comfortably across cultures, with teams in Latvia and Japan plus a degree from Malaysia.",
       ),
     ],
   }),
@@ -145,12 +154,11 @@ const children = [
     "Built an AI agentic workflow with GitHub Copilot that automates vulnerability remediation and submits fixes to affected repositories, boosting remediation numbers by 300% and successfully resolving 70% of the vulnerabilities it attempted.",
   ),
   bullet(
-    "Drove adoption across the PTFI MIS team in Jakarta with a hands-on workshop and AI guidelines for every release.",
+    "Drove adoption across the PTFI MIS team in Jakarta, running a hands-on workshop for every release and writing AI guidelines for operating the workflow.",
   ),
 
   ...entry("Scandiweb", "Remote · Riga, Latvia", [
     ["Senior Web Developer (Freelance)", "July 2024 – Present"],
-    ["Web Developer", "March 2022 – February 2024"],
   ]),
   bullet(
     "Rehired on a freelance basis and promoted to Senior Web Developer in the Service Cloud team.",
@@ -159,8 +167,15 @@ const children = [
     "Built a 24/7 AI automation system on a virtual private server that handles code changes end to end, from planning through testing, operated entirely from the Claude mobile app with no computer needed.",
   ),
   bullet(
-    "Rebuilt a teak furniture retailer’s storefront on Hyvä (Magento 2), restyling 100+ pages for mobile, tablet and desktop and rebuilding the core shopping journey: category, product, cart, checkout and wishlist.",
+    "Moved a teak furniture retailer’s category and product listing pages from Luma to Hyvä (Tailwind CSS, Alpine.js), rebuilding templates, filters, infinite scroll and a subcategory slider to match Figma designs at four breakpoints, from 320px to 1440px, following ADA accessibility practices.",
   ),
+  bullet(
+    "Restyled 100+ content, cart, checkout and account pages for the same retailer, and rebuilt add-to-cart popups, the wishlist and a product gallery with Vimeo video, resolving a conflict between Amasty and Mageplaza extensions.",
+  ),
+  bullet(
+    "Wrote a Magento data patch that moved all category and listing pages to the new design on deployment and removed outdated content, then restructured heading tags on the homepage, category and product pages for SEO.",
+  ),
+  role("Web Developer", "March 2022 – February 2024"),
   bullet(
     "Optimized the React-based ScandiPWA storefront of a Magento 2 (PHP) application, raising Google PageSpeed Insights scores from 65+ to 90+ on both mobile and desktop.",
   ),
@@ -170,14 +185,17 @@ const children = [
     ".",
   ),
   bullet(
-    "Leveraged Fastly CDN image optimization to serve device-sized images, improving load time and data efficiency by 5–10%.",
+    "Made Amasty Advanced Review work on the Rareseeds ScandiPWA storefront through new GraphQL endpoints, adding review filtering, up and down voting, comments, image uploads and star summaries.",
+  ),
+  bullet(
+    "Leveraged Fastly CDN image optimization and lazy loading to serve device-sized images, improving load time and data efficiency by 5–10% and taking vaping.com to a 90+ PageSpeed score on desktop.",
   ),
 
   ...entry("Tomato Co., Ltd.", "Tokyo, Japan", [
     ["Website Developer", "April 2024 – June 2024"],
   ]),
   bullet(
-    "Completed hands-on Angular training to strengthen front-end development skills.",
+    "Built websites with a Japanese team in Tokyo and completed hands-on Angular training to strengthen front-end development skills.",
   ),
 
   ...entry(
@@ -192,13 +210,30 @@ const children = [
     "Designed the MySQL database in Navicat down to the external (user-view) level and implemented it with Laravel Eloquent (PHP), giving each user a role-based view of event data.",
   ),
   bullet(
-    "Launched an event registration platform built with Laravel (PHP), MySQL, Bootstrap, jQuery and HTML, supporting 40+ agenda sessions and 100+ speakers and recording 8,000+ registrants.",
+    "Launched an event registration platform built with Laravel (PHP), MySQL, Bootstrap, jQuery and HTML, with REST API endpoints any front end can consume, supporting 40+ agenda sessions and 100+ speakers and recording 8,000+ registrants.",
   ),
   bullet(
     "Engineered an AI service with the Google API and a PHP library that generated the list of certificate-eligible participants from online event attendance, achieving 100% reliability in testing.",
   ),
   bullet(
     "Supervised a 4-person development team and prepared the project budget, achieving 90% on-time delivery with Jira Kanban boards and 80% cost savings through GitHub Student Developer Pack benefits.",
+  ),
+
+  heading("ORGANIZATIONS"),
+  ...entry(
+    "International Student Society of Indonesia UTM",
+    "Johor Bahru, Malaysia",
+    [["Event Director, Computing Test Preparation", "October 2019 – February 2020"]],
+    true,
+  ),
+  bullet(
+    "Led the event committee and partnered with final-year students to deliver mentoring sessions, with 90% of attendees passing the subject taught.",
+  ),
+  bullet(
+    "Spearheaded event promotion to Indonesian students on campus through Instagram and the campus wall magazine, attracting 100+ registrants and 60+ attendees.",
+  ),
+  bullet(
+    "Mentored first- and second-year students in Digital Logic and Programming Technique, reducing the number of Indonesian students repeating these courses by 80%.",
   ),
 
   heading("EDUCATION"),
@@ -215,7 +250,7 @@ const children = [
   ),
   bullet(
     t("Awards: ", { bold: true }),
-    "International Scholar Award, Faculty of Computing (2022); Dean’s List Awardee; Highest Distinction Student, Perhimpunan Pelajar Indonesia UTM (2021 & 2022); Karawang Scholarship Awardee.",
+    "International Scholar Award, Faculty of Computing (2022); Dean’s List Awardee, every semester; Highest Distinction Student, Perhimpunan Pelajar Indonesia UTM (2021 & 2022); Karawang Scholarship Awardee.",
   ),
 
   heading("CERTIFICATIONS"),
@@ -243,9 +278,16 @@ const children = [
 
   heading("SKILLS & LANGUAGES"),
   line(
-    "Technical Skills",
-    "PHP (Laravel, Magento 2) | JavaScript (React.js, jQuery) | HTML, CSS & Bootstrap | SQL & NoSQL (MySQL, Redis) | GraphQL | REST APIs | Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | GitHub Copilot | Claude | Hermes | Docker | Azure & Azure DevOps | Linux | Nginx | Jira | Java | C++",
+    "Languages & Frameworks",
+    "PHP (Laravel, Magento 2, Hyvä) | JavaScript & TypeScript (React.js, Alpine.js, jQuery, Angular) | HTML, CSS, Tailwind CSS, SCSS & Bootstrap | Java | C++",
   ),
+  line("Data & APIs", "MySQL | Redis | Elasticsearch | GraphQL | REST APIs"),
+  line(
+    "DevOps & Security",
+    "Git & GitHub | GitHub Actions & CI/CD | GitHub Advanced Security | Docker | Azure & Azure DevOps | Linux | Nginx | Fastly CDN",
+  ),
+  line("AI & Automation", "GitHub Copilot | Claude | Hermes | AI agentic workflows"),
+  line("Tools", "Jira | Figma | Postman | Navicat"),
   line(
     "Soft Skills",
     "Collaboration, Leadership, Teamwork, Communication, Problem-Solving and Presentation",
@@ -263,7 +305,7 @@ const doc = new Document({
     default: {
       document: {
         run: { font: FONT, size: BODY },
-        paragraph: { spacing: { line: 228 } },
+        paragraph: { spacing: { line: 246 } },
       },
     },
   },
@@ -288,7 +330,7 @@ const doc = new Document({
       properties: {
         page: {
           size: { width: 12240, height: 15840 },
-          margin: { top: 432, bottom: 400, left: 864, right: 864 },
+          margin: { top: 600, bottom: 600, left: 864, right: 864 },
         },
       },
       children,
