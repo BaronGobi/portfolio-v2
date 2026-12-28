@@ -21,4 +21,4 @@ deploys straight to production on Vercel.
 
 Whenever `public/Baron-Resume.pdf` is regenerated, send the new PDF to the user
 (SendUserFile) and wait for their approval before committing or pushing it.
-Confirm it is still one page first.
+Confirm it is no longer than two pages first.
